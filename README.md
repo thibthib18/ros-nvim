@@ -176,3 +176,7 @@ nnoremap <leader>bp <cmd>lua require('ros-nvim.build').catkin_make_pkg()<cr>
 nnoremap <leader>rt <cmd>lua require('ros-nvim.test').rostest()<cr>
 
 ```
+
+## 📄 License
+
+[MIT](LICENSE)
