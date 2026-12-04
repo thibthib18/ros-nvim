@@ -1,6 +1,8 @@
 # 🐢 ros-nvim 🐢
 [ROS](https://www.ros.org) in Neovim.
 
+<p align="center"><img src="assets/thumbnail.png" alt="ros-nvim thumbnail" width="500"></p>
+
 **List ROS nodes with live info 🔦**
 ![nodelist_compressed](https://user-images.githubusercontent.com/37300147/135919833-d8988f88-7bf6-4e62-928a-5470ff18a1b5.gif)
 **List ROS msgs with definitions ✉️**
